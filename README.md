@@ -25,7 +25,7 @@
 Upscale images and video, remove backgrounds, render HTML, build editable vectors, mockups and
 backgrounds, generate motion, and prepare stock metadata — from one fast, private workspace.
 
-**Version 1.0.3** · 34 studio tools · 217+ free AI providers · Free to start · Pro for $1/month
+**Version 1.0.3** · 34 studio tools · 217+ free AI providers · Free to start · No credit card required
 
 </div>
 
@@ -42,6 +42,9 @@ losing your work.
 The app is built for real production work on both **desktop and mobile**:
 
 - **One desk, 34 tools** across image, video, vector, motion, mockups, patterns and stock workflows.
+- **Studio desks you can try free** — Vector Studio, PSD Editor, Animation Studio, Animation
+  Generator, 3D Studio and Image to PSD all open on the Free plan with curated sample templates,
+  elements, shapes, graphics, fonts, backdrops, styles, scenes, palettes and materials.
 - **Private by design** — upscaling and background removal run on-device with models downloaded on
   demand, and exports stay on your machine.
 - **Multitasking that keeps your place** — settings, inputs, results and in-progress workflows survive
@@ -73,15 +76,15 @@ Every image below is a real capture from **Scalmo 1.0.3**.
   <tr>
     <td width="50%">
       <a href="screenshots/desktop-background-generator.png">
-        <img src="screenshots/desktop-background-generator.png" alt="Scalmo Background Generator creating a bold Floating Spheres 4K background" width="100%" />
+        <img src="screenshots/desktop-background-generator.png" alt="Scalmo Background Generator creating a bold 2K procedural background" width="100%" />
       </a>
-      <sub><b>Background Generator</b> — procedural 4K backgrounds, palettes and density controls.</sub>
+      <sub><b>Background Generator</b> — procedural backgrounds with palettes, aspect ratios and density controls.</sub>
     </td>
     <td width="50%">
       <a href="screenshots/desktop-vector-studio.png">
-        <img src="screenshots/desktop-vector-studio.png" alt="Scalmo Vector Studio with templates, layer panel, node tools and SVG export" width="100%" />
+        <img src="screenshots/desktop-vector-studio.png" alt="Scalmo Vector Studio with free sample templates, layer panel and node tools" width="100%" />
       </a>
-      <sub><b>Vector Studio (Pro)</b> — an editable vector editor with templates, layers, node tools and SVG/EPS/AI export.</sub>
+      <sub><b>Vector Studio (free trial)</b> — an editable vector editor with sample templates, layers, node tools and PNG export.</sub>
     </td>
   </tr>
   <tr>
@@ -93,17 +96,17 @@ Every image below is a real capture from **Scalmo 1.0.3**.
     </td>
     <td width="50%">
       <a href="screenshots/desktop-media-upscaler.png">
-        <img src="screenshots/desktop-media-upscaler.png" alt="Scalmo Media Upscaler showing a 4K result at 3840 by 2560 pixels" width="100%" />
+        <img src="screenshots/desktop-media-upscaler.png" alt="Scalmo Media Upscaler showing an on-device upscaled 2048 by 1365 result" width="100%" />
       </a>
-      <sub><b>Media Upscaler</b> — on-device image and video upscaling with Swin2SR and quality models up to 16K on Pro.</sub>
+      <sub><b>Media Upscaler</b> — on-device image and video upscaling with lightweight models and clean before/after preview.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <a href="screenshots/desktop-vector-generator.png">
-        <img src="screenshots/desktop-vector-generator.png" alt="Scalmo Vector Generator turning a text prompt into a layered vector poster in SVG, EPS and AI formats" width="100%" />
+        <img src="screenshots/desktop-vector-generator.png" alt="Scalmo Vector Generator turning a text prompt into a layered vector poster" width="100%" />
       </a>
-      <sub><b>Vector Generator</b> — prompt to layered vector artwork, validated and exported as SVG, EPS or AI.</sub>
+      <sub><b>Vector Generator</b> — prompt to layered vector artwork, validated and ready to export.</sub>
     </td>
     <td width="50%">
       <a href="screenshots/desktop-image-to-prompt.png">
@@ -127,7 +130,7 @@ Every image below is a real capture from **Scalmo 1.0.3**.
       <sub><b>Vector Studio</b></sub>
     </td>
     <td width="33.33%" align="center">
-      <a href="screenshots/mobile-background-generator.png"><img src="screenshots/mobile-background-generator.png" alt="Scalmo Android app Background Generator showing a Floating Spheres 4K background" width="100%" /></a>
+      <a href="screenshots/mobile-background-generator.png"><img src="screenshots/mobile-background-generator.png" alt="Scalmo Android app Background Generator showing a colorful Floating Spheres 2K background" width="100%" /></a>
       <sub><b>Background Generator</b></sub>
     </td>
   </tr>
@@ -137,7 +140,7 @@ Every image below is a real capture from **Scalmo 1.0.3**.
       <sub><b>Mockup Generator</b></sub>
     </td>
     <td width="33.33%" align="center">
-      <a href="screenshots/mobile-media-upscaler.png"><img src="screenshots/mobile-media-upscaler.png" alt="Scalmo Android app Media Upscaler with an upscaled 3840 by 2560 result" width="100%" /></a>
+      <a href="screenshots/mobile-media-upscaler.png"><img src="screenshots/mobile-media-upscaler.png" alt="Scalmo Android app Media Upscaler with an upscaled 2048 by 1365 result" width="100%" /></a>
       <sub><b>Media Upscaler</b></sub>
     </td>
     <td width="33.33%" align="center">
@@ -159,8 +162,8 @@ Every image below is a real capture from **Scalmo 1.0.3**.
 | **Android APK** | **[Download Android](https://scalmo.vercel.app/download/android)** | Direct APK for Android 6.0+ (versionCode 103). |
 | **Release manifest** | **[scalmo.vercel.app/releases.json](https://scalmo.vercel.app/releases.json)** | Live release metadata used by the app's download buttons. |
 
-> **Free to start.** Create an account on the web app or in the desktop/Android app. The Free plan
-> costs ৳0; Pro is **$1/month (৳135/month)**.
+> **Free to start.** Create an account on the web app or in the desktop/Android app and explore
+> every studio — no credit card required.
 
 ---
 
@@ -168,20 +171,36 @@ Every image below is a real capture from **Scalmo 1.0.3**.
 
 | Group | Tools | What you can do |
 | --- | --- | --- |
-| **Enhance** | Media Upscaler · Media Background Remover · Image to Illustration · AI/EPS Converter · Image Converter · Image to PSD *(Pro)* | Upscale images and video on-device, remove image/video backgrounds, illustrate images, convert AI/EPS/image formats and turn images into layered PSD files. |
+| **Enhance** | Media Upscaler · Media Background Remover · Image to Illustration · AI/EPS Converter · Image Converter · Image to PSD *(free trial)* | Upscale images and video on-device, remove image/video backgrounds, illustrate images, convert AI/EPS/image formats and turn images into layered PSD files. |
 | **Render** | HTML Renderer | Render one HTML page to PNG, JPG, MP4, EPS, SVG or PSD — with batch rendering and aspect-ratio detection. |
-| **Generate** | Motion Generator · Animation Generator · Animation Studio *(Pro)* · Photo to Video · Background Generator · Mockup Generator · Event Calendar · Color Palette Generator · Bento Builder · Halftone Studio · Dither Studio · ASCII Vision Studio · Knit Pattern Studio · Map Creator · Thumbnail Creator · 3D Studio *(Pro)* | Create motion clips, animations and photo-to-video pieces; generate 4K backgrounds, mockups, palettes, patterns, maps, calendars, thumbnails and 3D scenes. |
-| **Vector** | Vector Generator · Image to Vector · Vector Studio *(Pro)* · Seamless Patterns | Turn prompts or images into clean vector artwork; edit nodes, layers and colours in Vector Studio; export SVG, EPS and AI. |
-| **Studio** | Metadata Generator · Image to Prompt · Adobe Stock Tracker · Technical Checker · Keyword Studio · Stock File Fixer · PSD Editor *(Pro)* | Write stock metadata, generate image prompts with 217+ free providers, track Adobe Stock, check technical specs, build keyword sets, fix stock files and edit PSD layers. |
+| **Generate** | Motion Generator · Animation Generator · Animation Studio *(free trial)* · Photo to Video · Background Generator · Mockup Generator · Event Calendar · Color Palette Generator · Bento Builder · Halftone Studio · Dither Studio · ASCII Vision Studio · Knit Pattern Studio · Map Creator · Thumbnail Creator · 3D Studio *(free trial)* | Create motion clips, animations and photo-to-video pieces; generate procedural backgrounds, mockups, palettes, patterns, maps, calendars, thumbnails and 3D scenes. |
+| **Vector** | Vector Generator · Image to Vector · Vector Studio *(free trial)* · Seamless Patterns | Turn prompts or images into clean vector artwork; edit nodes, layers and colours in Vector Studio; export SVG, EPS and AI. |
+| **Studio** | Metadata Generator · Image to Prompt · Adobe Stock Tracker · Technical Checker · Keyword Studio · Stock File Fixer · PSD Editor *(free trial)* | Write stock metadata, generate image prompts with 217+ free providers, track Adobe Stock, check technical specs, build keyword sets, fix stock files and edit PSD layers. |
+
+### Try the studio desks on Free
+
+The full studio desks are open to explore on the Free plan:
+
+- **Vector Studio** — sample templates, shapes, graphics, illustrations, backdrops, fonts, patterns and animations to build and preview artwork; export PNG.
+- **PSD Editor** — sample templates, shapes, graphics, text lockups, fonts, backgrounds and patterns to edit layered documents.
+- **Animation Studio** — sample templates, artwork assets, text presets, fonts, motion presets, backdrops and audio to build a timeline.
+- **Animation Generator** — trial visual styles and prompt presets for motion pieces.
+- **3D Studio** — sample scenes, palettes and materials to render 3D compositions.
+- **Image to PSD** — try converting images into layered PSD files with monthly trial runs.
+
+A curated sample set is unlocked on each shelf — one or two templates, elements, shapes, graphics,
+fonts, backdrops, styles and scenes — so you can test the real workflow before creating your own.
 
 ### Highlights of version 1.0.3
 
+- **Studio desks open on Free** — Vector Studio, PSD Editor, Animation Studio, Animation Generator,
+  3D Studio and Image to PSD are available with curated sample templates and resources, while
+  keeping the existing plan features and access rules intact.
 - **217+ free AI providers** for Image to Prompt and Metadata Generator — including DeepSeek, GLM,
   Qwen, Mistral, Llama, Gemini and more — with official bundled logos, name-only rows and instant
   search across providers and models.
 - **New lightweight models** — Swin2SR Lightweight ×2, Real-World ×4 and Compressed ×4 for upscaling;
   MODNet Portrait, U2NetP and Silueta for background removal, with pinned integrity hashes.
-- **Pro editing desks** — Vector Studio, Animation Studio, 3D Studio, Image to PSD and PSD Editor.
 - **Multitasking without resets** — tool sessions survive navigation, and a fair scheduler runs heavy
   jobs with two concurrent lanes on desktop and one on Android.
 - **Security hardening** — sandboxed/context-isolated Electron shell, SSRF-safe validated network
@@ -192,25 +211,25 @@ Every image below is a real capture from **Scalmo 1.0.3**.
 
 ---
 
-## Simple pricing: Free and Pro
+## Free to start — every tool to explore
 
-Scalmo has two plans, both shown clearly inside the app.
+Scalmo is free to start at **৳0** — no credit card required.
 
-| | **Free** | **Pro** |
-| --- | --- | --- |
-| **Price** | ৳0 | **$1 / ৳135 per month** |
-| Media Upscaler &amp; Media Background Remover | Unlimited | Unlimited |
-| HTML Renderer | Unlimited up to 16K canvas | Unlimited up to 16K canvas |
-| Image to Vector, Image to Illustration, Metadata Generator, Adobe Stock Tracker, Image to Prompt | Unlimited | Unlimited |
-| Mockup Generator | Unlimited | Unlimited |
-| Motion, Photo to Video, Backgrounds, Animation Generator, Vector AI | Monthly allowances (10/month; Seamless 15/month) | Unlimited |
-| **Pro desks** — Vector Studio, Animation Studio, 3D Studio, Image to PSD, PSD Editor | — | Included |
-| Design library | Free designs | Free + premium designs |
-| Vector exports | PNG | PNG · SVG · EPS · AI |
-| Output ceiling | 2K stills · 1080p video | Up to 16K stills &amp; video |
+| | **Free plan** |
+| --- | --- |
+| **Price** | **৳0** |
+| Media Upscaler &amp; Media Background Remover | Unlimited |
+| HTML Renderer | Unlimited up to 16K canvas |
+| Image to Vector, Image to Illustration, Metadata Generator, Adobe Stock Tracker, Image to Prompt | Unlimited |
+| Mockup Generator | Unlimited |
+| Motion, Photo to Video, Backgrounds, Animation Generator, Vector AI | Monthly allowances (10/month; Seamless 15/month) |
+| **Studio desks** — Vector Studio, PSD Editor, Animation Studio, 3D Studio, Image to PSD | Open with curated sample templates &amp; resources; monthly trial runs/saves |
+| Design library | Free design templates and elements |
+| Vector exports | PNG from the studio desk |
+| Still &amp; video output | Up to 2K stills · 1080p video |
 
-Pro includes everything in Free, plus the premium libraries, every Pro desk and higher output
-ceilings. Upgrade inside the app or through the [Scalmo website](https://scalmo.vercel.app).
+Create an account and start creating immediately — all core tools, the full 217+ provider library
+and sample studio resources are ready to try on the Free plan.
 
 ---
 
@@ -222,25 +241,31 @@ single tool search, grouped workspace rail and consistent controls — so you ca
 out the subject, drop it into a mockup, build a matching background and prepare stock metadata
 without leaving the app.
 
-### 2. Private on-device processing
+### 2. Studio desks you can test for free
+Vector Studio, PSD Editor, Animation Studio, Animation Generator, 3D Studio and Image to PSD are
+not hidden behind a paywall. Each opens with a small set of unlocked sample templates, elements,
+shapes, graphics, fonts, backdrops, styles, scenes, palettes and materials — enough to build,
+edit and preview a real project on the Free plan.
+
+### 3. Private on-device processing
 Upscaling, background removal and many generators run locally in the app. Model weights are
 downloaded on demand from their publishers and checked before use, and exports are saved directly to
 your machine. HTML and SVG previews are sanitised and sandboxed, and desktop network access is
 validated and restricted to https public addresses.
 
-### 3. Genuine multitasking
+### 4. Genuine multitasking
 Moving from Media Upscaler to Background Generator or Vector Studio no longer restarts the tool or
 throws away your work. Inputs, results and in-progress workflows persist across sections, and heavy
 jobs continue in the background under a FIFO scheduler with a visible Waiting state and clean
 cancellation.
 
-### 4. Built for both desktop and touch
+### 5. Built for both desktop and touch
 The Windows, Android and web experiences share one design system: a paper-toned studio with a single
 violet accent for primary actions, readable typography, larger action icons and layouts audited from
 320 px phones through 1440 px desktops. Android automatically hides desktop-only GPU engines and
 oversized models so the app stays light on phones.
 
-### 5. A real stock-production workflow
+### 6. A real stock-production workflow
 Scalmo goes beyond image editing: **Metadata Generator**, **Adobe Stock Tracker**, **Technical
 Checker**, **Keyword Studio** and **Stock File Fixer** help prepare and check files against the
 submission rules stock portals expect. **Image to Prompt** now connects **217+ free AI providers**
@@ -275,10 +300,16 @@ Read the live policies: [Privacy Policy](https://scalmo.vercel.app/privacy.html)
 ## Frequently asked questions
 
 **Is Scalmo free?**
-Yes — the Free plan costs ৳0 and includes unlimited access to the core tools such as Media Upscaler,
-Media Background Remover, HTML Renderer, Image to Vector, Metadata Generator and Image to Prompt,
-with monthly allowances on some generators. Pro costs $1/month (৳135/month) and unlocks every Pro
-desk, premium designs, SVG/EPS/AI exports and up to 16K output.
+Yes — Scalmo is free to start at ৳0 with no credit card required. The Free plan includes unlimited
+access to core tools such as Media Upscaler, Media Background Remover, HTML Renderer, Image to
+Vector, Metadata Generator and Image to Prompt, monthly allowances on generators, and trial access
+to Vector Studio, PSD Editor, Animation Studio, Animation Generator, 3D Studio and Image to PSD
+with curated sample templates and resources.
+
+**Can I try Vector Studio, PSD Editor, Animation Studio and other studio desks for free?**
+Yes. Every studio desk opens on the Free plan. Each shelf has one or two unlocked sample items —
+templates, elements, shapes, graphics, fonts, backdrops, styles, scenes, palettes and materials —
+so you can build, edit and preview a real project before creating your own.
 
 **Which platforms are supported?**
 Scalmo runs in the browser at **[scalmo.vercel.app](https://scalmo.vercel.app)**, as a Windows
